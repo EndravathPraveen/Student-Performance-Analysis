@@ -1,0 +1,12 @@
+import pandas as pd
+
+data = pd.read_csv("students.csv")
+
+print(data.describe())
+
+# Average marks
+print("Average Marks:", data["math"].mean())
+
+# Top student
+top = data.sort_values(by="math", ascending=False)
+print(top.head())
